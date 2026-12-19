@@ -8,9 +8,9 @@ Practice PHP functions, loops, conditionals, and calculations across three in-cl
 
 | File | Purpose |
 |---|---|
-| `bmi.php` | *(Pending)* BMI calculator with category classification (Exercise A) |
-| `multiplication.php` | *(Pending)* Multiplication table generator using nested loops (Exercise B) |
-| `primes.php` | *(Pending)* Prime number checker and generator (Exercise C — bonus) |
+| `bmi.php` | BMI calculator with 4-tier classification and bonus multi-case test table (Exercise A) |
+| `multiplication.php` | Multiplication table (2–9) with nested `for` loops, highlighting multiples of 10 and perfect squares (Exercise B) |
+| `primes.php` | Reusable `isPrime()` function listing all 25 primes from 1–100 in a 5-column grid with twin primes highlighted (Exercise C — bonus) |
 
 ## How to run
 
@@ -19,7 +19,9 @@ Practice PHP functions, loops, conditionals, and calculations across three in-cl
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- BMI formula calculation (`round($bmi, 2)`) and 4-case verification table
+- Nested-loop HTML multiplication table with visual swatches for multiples of 10 and perfect squares
+- Prime checker (`isPrime()`) with 5-column grid and twin-prime red highlighting
 
 ## What I learned
 
@@ -29,7 +31,7 @@ Practice PHP functions, loops, conditionals, and calculations across three in-cl
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 

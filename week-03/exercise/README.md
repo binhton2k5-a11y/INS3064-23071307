@@ -8,9 +8,9 @@ Handle GET/POST forms, server-side validation, and simple login flows in PHP.
 
 | File | Purpose |
 |---|---|
-| `contact.php` | *(Pending)* Contact form with server-side validation (Exercise A) |
-| `calculator.php` | *(Pending)* Basic web calculator using POST data (Exercise B) |
-| `login.php` | *(Pending)* Simple login form with session state (Exercise C — bonus) |
+| `contact.php` | Self-submitting POST contact form with email (`FILTER_VALIDATE_EMAIL`), 10–11 digit phone (`preg_match`), sticky fields, and XSS escaping (Exercise A) |
+| `calculator.php` | Web calculator with two numeric inputs, `+ − × ÷` dropdown, division-by-zero protection, and equation output (Exercise B) |
+| `login.php` | Session-tracked login form (`admin` / `123456`) that locks inputs after 3 failed attempts with Reset Attempts link (Exercise C — bonus) |
 
 ## How to run
 
@@ -19,7 +19,8 @@ Handle GET/POST forms, server-side validation, and simple login flows in PHP.
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- Full server-side validation and sticky form retention across `contact.php` and `calculator.php`
+- Session-based failed login counter and automatic account lockout in `login.php`
 
 ## What I learned
 
@@ -29,7 +30,7 @@ Handle GET/POST forms, server-side validation, and simple login flows in PHP.
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 

@@ -8,9 +8,9 @@ Practice basic PHP output (`echo`, `print`), variables, HTML embedding, and cond
 
 | File | Purpose |
 |---|---|
-| `hello.php` | *(Pending)* Basic PHP output with `echo`, `print`, and comments (Exercise A) |
-| `personal.php` | *(Pending)* HTML5 personal info page using PHP variables, `date()`, and `foreach` (Exercise B) |
-| `greeting.php` | *(Pending)* Time-based greeting using `date('G')` and dynamic styles (Exercise C — bonus) |
+| `hello.php` | Basic PHP output with `echo`, `print`, single-line and multi-line comments (Exercise A) |
+| `personal.php` | HTML5 personal info page using PHP variables, `date()`, and `foreach` (Exercise B) |
+| `greeting.php` | Time-based greeting using `date('G')` with dynamic background color theme (Exercise C — bonus) |
 
 ## How to run
 
@@ -19,7 +19,9 @@ Practice basic PHP output (`echo`, `print`), variables, HTML embedding, and cond
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- `hello.php` printing greeting lines with `echo` and `print` plus student header comment
+- `personal.php` displaying name, student ID, age, hobbies list, and live server date/time
+- `greeting.php` switching greeting text and background theme across all four daily time periods
 
 ## What I learned
 
@@ -29,7 +31,7 @@ Practice basic PHP output (`echo`, `print`), variables, HTML embedding, and cond
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 
