@@ -23,11 +23,11 @@
 | 04 | Exercise 04 — Introduction to MySQL | [week-04/exercise](week-04/exercise) | *(Add YouTube video link)* |
 | 04 | Homework 04 — University Database (`university_db.sql`) | [week-04/homework](week-04/homework) | *(Add YouTube video link)* |
 | 05 | Exercise 05 — Introduction to SQL | [week-05/exercise](week-05/exercise) | *(Add YouTube video link)* |
-| 05 | Homework 05 — University SQL Queries (`university_queries.sql`) | [week-05/homework](week-05/homework) | *(Add YouTube video link)* |
+| 05 | Homework 05 — University SQL Queries (`university_queries.sql`) | [week-05/homework](week-05/homework) | [Watch Demo](https://youtu.be/I3qVr7NeFv0) |
 | 06 | Exercise 06 — Database Design | [week-06/exercise](week-06/exercise) | *(Add YouTube video link)* |
-| 06 | Homework 06 — Online Bookstore ERD & Schema | [week-06/homework](week-06/homework) | *(Add YouTube video link)* |
+| 06 | Homework 06 — Online Bookstore ERD & Schema | [week-06/homework](week-06/homework) | [Watch Demo](https://youtu.be/K0IHHPIK9gc) |
 | 07 | Exercise 07 — Advanced SQL | [week-07/exercise](week-07/exercise) | *(Add YouTube video link)* |
-| 07 | Homework 07 — Advanced Bookstore Queries | [week-07/homework](week-07/homework) | *(Add YouTube video link)* |
+| 07 | Homework 07 — Advanced Bookstore Queries | [week-07/homework](week-07/homework) | [Watch Demo](https://youtu.be/yU0DRgiv0RE) |
 | 08 | Review & Midterm Exam | [week-08](week-08) | N/A |
 | 09 | Exercise 09 — Error Handling and Debugging | [week-09/exercise](week-09/exercise) | *(Add YouTube video link)* |
 | 09 | Homework 09 — Robust Calculator | [week-09/homework](week-09/homework) | *(Add YouTube video link)* |

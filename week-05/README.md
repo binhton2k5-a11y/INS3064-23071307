@@ -2,7 +2,7 @@
 
 - **Student:** Hoang Hoa Binh (23071307)
 - **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
-- **Homework 05 (University SQL Queries):** [homework/](homework/) — Video: *(Add YouTube video link)*
+- **Homework 05 (University SQL Queries):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/I3qVr7NeFv0)
 
 ## Key Things Learned
 

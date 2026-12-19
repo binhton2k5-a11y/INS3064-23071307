@@ -35,4 +35,4 @@ Design a 3NF Online Bookstore relational database with a text-based ERD (`bookst
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W06 | Homework 06 | Online Bookstore ERD & Schema | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/K0IHHPIK9gc)

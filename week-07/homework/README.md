@@ -32,4 +32,4 @@ Write 10 advanced SQL queries (`bookstore_queries.sql`) including multi-table jo
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W07 | Homework 07 | Advanced Bookstore Queries | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/yU0DRgiv0RE)

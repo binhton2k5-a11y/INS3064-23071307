@@ -33,4 +33,4 @@ Write 10 documented SQL queries against `university_db` covering filtering, sort
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W05 | Homework 05 | University SQL Queries | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/I3qVr7NeFv0)
