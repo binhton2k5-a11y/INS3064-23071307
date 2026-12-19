@@ -5,8 +5,7 @@
 - **Class:** INS3064 — Multimedia Design and Web Development (VNU-IS)
 - **GitHub:** https://github.com/binhton2k5-a11y/INS3064-23071307
 - **YouTube Channel:** https://www.youtube.com/channel/UCt9yGD47RvcR2roHeB2einw
-- **YouTube Playlist:** *(Create one Unlisted/Public playlist named `INS3064 - 23071307 - Hoang Hoa Binh` and paste the playlist URL here)*
-- **Previous repository name:** N/A (existing repository `INS3064-23071307` reorganized into the official `week-01/`–`week-15/` structure)
+- **YouTube Playlist:** [INS3064 - 23071307 - Hoang Hoa Binh](https://youtube.com/playlist?list=PLO-yB122EIJM)
 
 ---
 
