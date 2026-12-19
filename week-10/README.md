@@ -2,7 +2,7 @@
 
 - **Student:** Hoang Hoa Binh (23071307)
 - **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
-- **Homework 10 (Contact Manager (PDO CRUD)):** [homework/](homework/) — Video: *(Add YouTube video link)*
+- **Homework 10 (Contact Manager (PDO CRUD)):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/IU0zKeg5KGA)
 
 ## Key Things Learned
 

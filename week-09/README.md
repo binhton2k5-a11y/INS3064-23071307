@@ -2,7 +2,7 @@
 
 - **Student:** Hoang Hoa Binh (23071307)
 - **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
-- **Homework 09 (Robust Calculator):** [homework/](homework/) — Video: *(Add YouTube video link)*
+- **Homework 09 (Robust Calculator):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/EU0j98Q9JU0)
 
 ## Key Things Learned
 

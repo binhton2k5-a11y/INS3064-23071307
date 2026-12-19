@@ -41,4 +41,4 @@ Refactor the Contact Manager into a clean OOP + MVC architecture (`contact_manag
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W11 | Homework 11 | Contact Manager (OOP MVC) | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/m9NuF1UAWnw)

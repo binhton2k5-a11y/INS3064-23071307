@@ -34,4 +34,4 @@ Build a single-file PHP calculator (`calculator.php`) with custom exceptions, sa
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W09 | Homework 09 | Robust Calculator | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/EU0j98Q9JU0)

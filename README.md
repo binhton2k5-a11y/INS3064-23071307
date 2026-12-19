@@ -15,13 +15,13 @@
 | Week | Assignment | Code | Video |
 |---|---|---|---|
 | 01 | Exercise 01 — Introduction to PHP | [week-01/exercise](week-01/exercise) | *(Add YouTube video link)* |
-| 01 | Homework 01 — Personal Portfolio | [week-01/homework](week-01/homework) | *(Add YouTube video link)* |
+| 01 | Homework 01 — Personal Portfolio | [week-01/homework](week-01/homework) | [Watch Demo](https://youtu.be/JNxEYtZXOJA) |
 | 02 | Exercise 02 — Programming with PHP | [week-02/exercise](week-02/exercise) | *(Add YouTube video link)* |
-| 02 | Homework 02 — Grade Calculator | [week-02/homework](week-02/homework) | *(Add YouTube video link)* |
+| 02 | Homework 02 — Grade Calculator | [week-02/homework](week-02/homework) | [Watch Demo](https://youtu.be/OyInf8tetuA) |
 | 03 | Exercise 03 — Dynamic Websites and Forms | [week-03/exercise](week-03/exercise) | *(Add YouTube video link)* |
-| 03 | Homework 03 — Registration & Survey Workflow | [week-03/homework](week-03/homework) | *(Add YouTube video link)* |
+| 03 | Homework 03 — Registration & Survey Workflow | [week-03/homework](week-03/homework) | [Watch Demo](https://youtu.be/POBag9Yj0rY) |
 | 04 | Exercise 04 — Introduction to MySQL | [week-04/exercise](week-04/exercise) | *(Add YouTube video link)* |
-| 04 | Homework 04 — University Database (`university_db.sql`) | [week-04/homework](week-04/homework) | *(Add YouTube video link)* |
+| 04 | Homework 04 — University Database (`university_db.sql`) | [week-04/homework](week-04/homework) | [Watch Demo](https://youtu.be/HOpeb_rPcLw) |
 | 05 | Exercise 05 — Introduction to SQL | [week-05/exercise](week-05/exercise) | *(Add YouTube video link)* |
 | 05 | Homework 05 — University SQL Queries (`university_queries.sql`) | [week-05/homework](week-05/homework) | [Watch Demo](https://youtu.be/I3qVr7NeFv0) |
 | 06 | Exercise 06 — Database Design | [week-06/exercise](week-06/exercise) | *(Add YouTube video link)* |
@@ -30,13 +30,13 @@
 | 07 | Homework 07 — Advanced Bookstore Queries | [week-07/homework](week-07/homework) | [Watch Demo](https://youtu.be/yU0DRgiv0RE) |
 | 08 | Review & Midterm Exam | [week-08](week-08) | N/A |
 | 09 | Exercise 09 — Error Handling and Debugging | [week-09/exercise](week-09/exercise) | *(Add YouTube video link)* |
-| 09 | Homework 09 — Robust Calculator | [week-09/homework](week-09/homework) | *(Add YouTube video link)* |
+| 09 | Homework 09 — Robust Calculator | [week-09/homework](week-09/homework) | [Watch Demo](https://youtu.be/EU0j98Q9JU0) |
 | 10 | Exercise 10 — PHP with MySQL | [week-10/exercise](week-10/exercise) | *(Add YouTube video link)* |
-| 10 | Homework 10 — Contact Manager (PDO CRUD) | [week-10/homework](week-10/homework) | *(Add YouTube video link)* |
+| 10 | Homework 10 — Contact Manager (PDO CRUD) | [week-10/homework](week-10/homework) | [Watch Demo](https://youtu.be/IU0zKeg5KGA) |
 | 11 | Exercise 11 — Programming Techniques | [week-11/exercise](week-11/exercise) | *(Add YouTube video link)* |
-| 11 | Homework 11 — Contact Manager (OOP MVC) | [week-11/homework](week-11/homework) | *(Add YouTube video link)* |
+| 11 | Homework 11 — Contact Manager (OOP MVC) | [week-11/homework](week-11/homework) | [Watch Demo](https://youtu.be/m9NuF1UAWnw) |
 | 12 | Exercise 12 — Web Application Development | [week-12/exercise](week-12/exercise) | *(Add YouTube video link)* |
-| 12 | Homework 12 — Product Management System | [week-12/homework](week-12/homework) | *(Add YouTube video link)* |
+| 12 | Homework 12 — Product Management System | [week-12/homework](week-12/homework) | [Watch Demo](https://youtu.be/qP6YVkmqDQM) |
 | 13 | Exercise 13 — Cookies and Sessions | [week-13/exercise](week-13/exercise) | *(Add YouTube video link)* |
 | 13 | Homework 13 — Product Catalog with Authentication | [week-13/homework](week-13/homework) | *(Add YouTube video link)* |
 | 14 | Exercise 14 — Security Methods | [week-14/exercise](week-14/exercise) | *(Add YouTube video link)* |

@@ -39,4 +39,4 @@ Build an MVC Product & Category Management System (`product_app/`) with foreign-
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W12 | Homework 12 | Product Management System | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/qP6YVkmqDQM)

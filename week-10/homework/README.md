@@ -41,4 +41,4 @@ Build a responsive Contact Manager web application (`contact_manager/`) using PH
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W10 | Homework 10 | Contact Manager (PDO CRUD) | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/IU0zKeg5KGA)

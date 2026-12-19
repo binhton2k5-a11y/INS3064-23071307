@@ -2,7 +2,7 @@
 
 - **Student:** Hoang Hoa Binh (23071307)
 - **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
-- **Homework 01 (Personal Portfolio):** [homework/](homework/) — Video: *(Add YouTube video link)*
+- **Homework 01 (Personal Portfolio):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/JNxEYtZXOJA)
 
 ## Key Things Learned
 

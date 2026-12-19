@@ -34,4 +34,4 @@ Create a single-file personal portfolio page (`portfolio.php`) using PHP embedde
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W01 | Homework 01 | Personal Portfolio | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/JNxEYtZXOJA)

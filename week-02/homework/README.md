@@ -34,4 +34,4 @@ Build a PHP grade calculator that computes student averages, highest/lowest scor
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W02 | Homework 02 | Grade Calculator | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/OyInf8tetuA)

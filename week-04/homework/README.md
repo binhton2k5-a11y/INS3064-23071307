@@ -35,4 +35,4 @@ Design and implement an idempotent relational MySQL database (`university_db.sql
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W04 | Homework 04 | University Database | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/HOpeb_rPcLw)

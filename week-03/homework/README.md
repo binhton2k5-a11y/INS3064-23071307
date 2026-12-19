@@ -36,4 +36,4 @@ Create a three-step PHP registration and programming survey workflow (`register.
 ## Demo video
 
 - **Expected YouTube Title:** `INS3064 | W03 | Homework 03 | Registration & Survey Workflow | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
+- **Video Link:** [Watch Demo on YouTube](https://youtu.be/POBag9Yj0rY)

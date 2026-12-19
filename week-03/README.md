@@ -2,7 +2,7 @@
 
 - **Student:** Hoang Hoa Binh (23071307)
 - **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
-- **Homework 03 (Registration & Survey Workflow):** [homework/](homework/) — Video: *(Add YouTube video link)*
+- **Homework 03 (Registration & Survey Workflow):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/POBag9Yj0rY)
 
 ## Key Things Learned
 
