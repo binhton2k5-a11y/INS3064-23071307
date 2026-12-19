@@ -1,5 +1,6 @@
 /*
- * Students: Hoàng Hòa Bình
+ * Student Name: Hoang Hoa Binh
+ * Student ID: 23071307
  * Assignment: Homework 6 - Online Bookstore Database Design
  * Date: 2026-10-18
  * Files: bookstore_db.sql and bookstore_erd.md
@@ -49,7 +50,8 @@ illustrative classroom data, not verified real-world bibliographic records.
 SET NAMES utf8mb4;
 -- Strict input validation for this import session; preserve existing SQL modes.
 SET SESSION sql_mode = CONCAT_WS(',', @@SESSION.sql_mode, 'STRICT_ALL_TABLES');
-CREATE DATABASE IF NOT EXISTS bookstore_db
+DROP DATABASE IF EXISTS bookstore_db;
+CREATE DATABASE bookstore_db
     CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE bookstore_db;
 

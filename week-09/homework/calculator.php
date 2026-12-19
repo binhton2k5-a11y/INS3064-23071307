@@ -293,7 +293,7 @@ if (isset($_SESSION['history']) && is_array($_SESSION['history'])) {
             </table></div>
         <?php endif; ?>
     </section>
-    <footer>Hoang Hoa Binh · 23070612<br>PHP error handling &amp; session history</footer>
+    <footer>Hoang Hoa Binh · 23071307<br>PHP error handling &amp; session history</footer>
 </main>
 </body>
 </html>

@@ -1,40 +1,53 @@
 <?php
+/**
+ * INS3064 - Week 02 - Homework 02: Grade Calculator
+ * Student Name: Hoang Hoa Binh
+ * Student ID: 23071307
+ * Description: Calculates student score averages, highest/lowest scores, letter grades,
+ *              ranks students in descending order, and displays the course roster.
+ */
+
+// Student score dataset (10-point grading scale)
 $students = [
-    ['name' => 'Hoàng Hòa Bình', 'scores' => [8.5, 9.2, 7.8, 9.0]],
-    ['name' => 'Nguyễn Tiến Đạt', 'scores' => [7.0, 6.5, 8.0, 7.2]],
-    ['name' => 'Cao Hoàng Anh', 'scores' => [6.3, 6.3, 6.3, 6.3]],
-    ['name' => 'Lê Minh Dương', 'scores' => [1.0, 2.0, 1.0, 2.0]],
-    ['name' => 'Đỗ Hữu Hiệp', 'scores' => [10.0, 10.0, 10.0, 10.0]],
+    ['name' => 'Hoang Hoa Binh', 'scores' => [8.5, 9.2, 7.8, 9.0]],
+    ['name' => 'Nguyen Tien Dat', 'scores' => [7.0, 6.5, 8.0, 7.2]],
+    ['name' => 'Cao Hoang Anh', 'scores' => [6.3, 6.3, 6.3, 6.3]],
+    ['name' => 'Le Minh Duong', 'scores' => [1.0, 2.0, 1.0, 2.0]],
+    ['name' => 'Do Huu Hiep', 'scores' => [10.0, 10.0, 10.0, 10.0]],
 ];
 
+// Course and instructor list
 $courses = [
     [
         'code' => 'INS3141',
         'name' => 'Transmission of Information',
-        'teacher' => 'TS Đinh Văn Linh',
+        'teacher' => 'Dr. Dinh Van Linh',
     ],
     [
         'code' => 'INS3135',
         'name' => 'Simulation of Digital Circuits',
-        'teacher' => 'TS Phạm Thị Việt Hương',
+        'teacher' => 'Dr. Pham Thi Viet Huong',
     ],
     [
         'code' => 'INS3155',
         'name' => 'Computer Vision',
-        'teacher' => 'TS Kim Đình Thái',
+        'teacher' => 'Dr. Kim Dinh Thai',
     ],
     [
         'code' => 'INS3109',
         'name' => 'Networks and Telecommunications',
-        'teacher' => 'TS Nguyễn Ngọc Tân',
+        'teacher' => 'Dr. Nguyen Ngoc Tan',
     ],
     [
         'code' => 'INS3181',
         'name' => 'Embedded Systems and Microcontrollers',
-        'teacher' => 'TS Dương Quang Khánh',
+        'teacher' => 'Dr. Duong Quang Khanh',
     ],
 ];
 
+/**
+ * Calculate the arithmetic average of an array of numeric scores, rounded to 1 decimal place.
+ */
 function calculateAverage(array $scores): float
 {
     $scoreCount = count($scores);
@@ -51,6 +64,9 @@ function calculateAverage(array $scores): float
     return round($total / $scoreCount, 1);
 }
 
+/**
+ * Assign a letter grade (A-F) based on the 10-point average score.
+ */
 function assignGrade(float $average): string
 {
     if ($average >= 9) {
@@ -66,16 +82,23 @@ function assignGrade(float $average): string
     }
 }
 
+/**
+ * Map a letter grade to its corresponding CSS class name.
+ */
 function gradeClass(string $grade): string
 {
     return 'grade-' . strtolower($grade);
 }
 
+/**
+ * Escape text safely for HTML output to prevent XSS.
+ */
 function escapeHtml(string $value): string
 {
     return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 }
 
+// Compute summary statistics for each student
 $results = [];
 foreach ($students as $originalIndex => $student) {
     $scores = $student['scores'];
@@ -92,6 +115,7 @@ foreach ($students as $originalIndex => $student) {
     ];
 }
 
+// Sort students by average score descending, preserving original order on ties
 usort($results, function (array $firstStudent, array $secondStudent): int {
     if ($firstStudent['average'] === $secondStudent['average']) {
         return $firstStudent['original_index'] <=> $secondStudent['original_index'];
@@ -101,11 +125,11 @@ usort($results, function (array $firstStudent, array $secondStudent): int {
 });
 ?>
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quản lý sinh viên và môn học</title>
+    <title>Student Grade Calculator and Course List | Homework 02</title>
     <style>
         :root {
             color-scheme: light;
@@ -184,6 +208,13 @@ usort($results, function (array $firstStudent, array $secondStudent): int {
         .grade-d { color: #b54708; }
         .grade-f { color: #b42318; }
 
+        footer {
+            margin-top: 28px;
+            text-align: center;
+            color: #52615e;
+            font-size: 0.85rem;
+        }
+
         @media (max-width: 600px) {
             body {
                 padding: 24px 12px;
@@ -202,8 +233,8 @@ usort($results, function (array $firstStudent, array $secondStudent): int {
 </head>
 <body>
     <main>
-        <h1>Quản lý sinh viên và môn học</h1>
-        <p class="subtitle">Bảng điểm của 5 sinh viên. Điểm được tính trên thang 10: A ≥ 9, B ≥ 8, C ≥ 7, D ≥ 6, còn lại là F.</p>
+        <h1>Student Grade Calculator &amp; Course Roster</h1>
+        <p class="subtitle">Scoreboard for 5 students on a 10-point grading scale: A &ge; 9, B &ge; 8, C &ge; 7, D &ge; 6, and F below 6.</p>
 
         <div class="table-wrap">
             <table>
@@ -236,14 +267,14 @@ usort($results, function (array $firstStudent, array $secondStudent): int {
             </table>
         </div>
 
-        <h2 style="margin-top: 32px; color: #145a50;">Danh sách môn học và giảng viên</h2>
+        <h2 style="margin-top: 32px; color: #145a50;">Courses and Instructors</h2>
         <div class="table-wrap">
             <table>
                 <thead>
                     <tr>
-                        <th scope="col">Mã môn học</th>
-                        <th scope="col">Tên môn học</th>
-                        <th scope="col">Giảng viên</th>
+                        <th scope="col">Course Code</th>
+                        <th scope="col">Course Title</th>
+                        <th scope="col">Instructor</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -257,6 +288,8 @@ usort($results, function (array $firstStudent, array $secondStudent): int {
                 </tbody>
             </table>
         </div>
+
+        <footer>INS3064 &middot; Week 02 Homework 02 &middot; Hoang Hoa Binh (23071307)</footer>
     </main>
 </body>
 </html>

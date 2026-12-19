@@ -1,10 +1,11 @@
 -- ==============================================================================
--- ASSIGNMENT: Homework 4 - Introduction to MySQL (INS3064)
--- STUDENT NAME: Hoàng Hòa Bình
+-- ASSIGNMENT: Week 04 - Homework 04: Introduction to MySQL (INS3064)
+-- STUDENT NAME: Hoang Hoa Binh
 -- STUDENT ID: 23071307
 -- DATE: 2026-10-05
 -- FILE: university_db.sql
--- DESCRIPTION: Full relational database schema and seed data for University Course Registration System.
+-- DESCRIPTION: Full relational database schema and seed data for a
+--              University Course Registration System.
 -- ==============================================================================
 
 -- ------------------------------------------------------------------------------
@@ -37,7 +38,7 @@ CREATE TABLE instructors (
     phone VARCHAR(20),
     hire_date DATE,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
-    CONSTRAINT fk_instructors_department FOREIGN KEY (department_id) 
+    CONSTRAINT fk_instructors_department FOREIGN KEY (department_id)
         REFERENCES departments(id) ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
@@ -52,7 +53,7 @@ CREATE TABLE students (
     gender ENUM('Male', 'Female', 'Other') DEFAULT 'Male',
     gpa DECIMAL(3,2) DEFAULT 0.00 CHECK (gpa BETWEEN 0.00 AND 4.00),
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
-    CONSTRAINT fk_students_department FOREIGN KEY (department_id) 
+    CONSTRAINT fk_students_department FOREIGN KEY (department_id)
         REFERENCES departments(id) ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
@@ -67,9 +68,9 @@ CREATE TABLE courses (
     credits INT NOT NULL DEFAULT 3,
     description TEXT,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
-    CONSTRAINT fk_courses_department FOREIGN KEY (department_id) 
+    CONSTRAINT fk_courses_department FOREIGN KEY (department_id)
         REFERENCES departments(id) ON DELETE RESTRICT ON UPDATE CASCADE,
-    CONSTRAINT fk_courses_instructor FOREIGN KEY (instructor_id) 
+    CONSTRAINT fk_courses_instructor FOREIGN KEY (instructor_id)
         REFERENCES instructors(id) ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
@@ -94,11 +95,11 @@ CREATE TABLE enrollments (
     grade DECIMAL(3,2) DEFAULT NULL CHECK (grade IS NULL OR (grade BETWEEN 0.00 AND 4.00)),
     letter_grade ENUM('A', 'B', 'C', 'D', 'F') DEFAULT NULL,
     CONSTRAINT unique_enrollment UNIQUE (student_id, course_id, semester_id),
-    CONSTRAINT fk_enrollments_student FOREIGN KEY (student_id) 
+    CONSTRAINT fk_enrollments_student FOREIGN KEY (student_id)
         REFERENCES students(id) ON DELETE CASCADE ON UPDATE CASCADE,
-    CONSTRAINT fk_enrollments_course FOREIGN KEY (course_id) 
+    CONSTRAINT fk_enrollments_course FOREIGN KEY (course_id)
         REFERENCES courses(id) ON DELETE CASCADE ON UPDATE CASCADE,
-    CONSTRAINT fk_enrollments_semester FOREIGN KEY (semester_id) 
+    CONSTRAINT fk_enrollments_semester FOREIGN KEY (semester_id)
         REFERENCES semesters(id) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
@@ -108,35 +109,35 @@ CREATE TABLE enrollments (
 
 -- Seed 1: departments (5 records)
 INSERT INTO departments (id, name, code) VALUES
-(1, 'Khoa Công nghệ Thông tin', 'CNTT'),
-(2, 'Khoa Multimedia & Thiết kế Web', 'MMD'),
-(3, 'Khoa Quản trị Kinh doanh', 'QTKD'),
-(4, 'Khoa Ngôn ngữ Anh', 'NNA'),
-(5, 'Khoa Điện tử Viễn thông', 'DTVT');
+(1, 'Faculty of Information Technology', 'IT'),
+(2, 'Faculty of Multimedia & Web Design', 'MMD'),
+(3, 'Faculty of Business Administration', 'BA'),
+(4, 'Faculty of English Language', 'ENG'),
+(5, 'Faculty of Electronics & Telecommunications', 'ET');
 
 -- Seed 2: instructors (5 records)
 INSERT INTO instructors (id, department_id, name, email, phone, hire_date) VALUES
-(1, 1, 'TS Đinh Văn Linh', 'linh.dinh@university.edu.vn', '0901234567', '2015-09-01'),
-(2, 2, 'TS Phạm Thị Việt Hương', 'huong.pham@university.edu.vn', '0912345678', '2018-02-15'),
-(3, 3, 'TS Kim Đình Thái', 'thai.kim@university.edu.vn', '0923456789', '2012-11-20'),
-(4, 4, 'TS Nguyễn Ngọc Tân', 'tan.nguyen@university.edu.vn', '0934567890', '2020-08-01'),
-(5, 5, 'TS Dương Quang Khánh', 'khanh.duong@university.edu.vn', '0945678901', '2016-04-10');
+(1, 1, 'Dr. Dinh Van Linh', 'linh.dinh@university.edu.vn', '0901234567', '2015-09-01'),
+(2, 2, 'Dr. Pham Thi Viet Huong', 'huong.pham@university.edu.vn', '0912345678', '2018-02-15'),
+(3, 3, 'Dr. Kim Dinh Thai', 'thai.kim@university.edu.vn', '0923456789', '2012-11-20'),
+(4, 4, 'Dr. Nguyen Ngoc Tan', 'tan.nguyen@university.edu.vn', '0934567890', '2020-08-01'),
+(5, 5, 'Dr. Duong Quang Khanh', 'khanh.duong@university.edu.vn', '0945678901', '2016-04-10');
 
 -- Seed 3: students (5 records)
 INSERT INTO students (id, department_id, student_code, name, email, gender, gpa) VALUES
-(1, 2, 'SV2024001', 'Hoàng Hòa Bình', 'binh.hoang2024001@st.university.edu.vn', 'Male', 3.65),
-(2, 2, 'SV2024002', 'Nguyễn Tiến Đạt', 'dat.nguyen2024002@st.university.edu.vn', 'Male', 3.80),
-(3, 1, 'SV2024003', 'Cao Hoàng Anh', 'anh.cao2024003@st.university.edu.vn', 'Male', 3.20),
-(4, 3, 'SV2024004', 'Lê Minh Dương', 'duong.le2024004@st.university.edu.vn', 'Male', 2.95),
-(5, 5, 'SV2024005', 'Đỗ Hữu Hiệp', 'hiep.do2024005@st.university.edu.vn', 'Male', 3.40);
+(1, 2, 'SV2024001', 'Hoang Hoa Binh', 'binh.hoang2024001@st.university.edu.vn', 'Male', 3.65),
+(2, 2, 'SV2024002', 'Nguyen Tien Dat', 'dat.nguyen2024002@st.university.edu.vn', 'Male', 3.80),
+(3, 1, 'SV2024003', 'Cao Hoang Anh', 'anh.cao2024003@st.university.edu.vn', 'Male', 3.20),
+(4, 3, 'SV2024004', 'Le Minh Duong', 'duong.le2024004@st.university.edu.vn', 'Male', 2.95),
+(5, 5, 'SV2024005', 'Do Huu Hiep', 'hiep.do2024005@st.university.edu.vn', 'Male', 3.40);
 
 -- Seed 4: courses (5 records)
 INSERT INTO courses (id, department_id, instructor_id, course_code, title, credits, description) VALUES
-(1, 1, 1, 'INS3141', 'Transmission of Information', 3, 'Transmission of Information'),
-(2, 2, 2, 'INS3135', 'Simulation of Digital Circuits', 3, 'Simulation of Digital Circuits'),
-(3, 3, 3, 'INS3155', 'Computer Vision', 3, 'Computer Vision'),
-(4, 4, 4, 'INS3109', 'Networks and Telecommunications', 3, 'Networks and Telecommunications'),
-(5, 5, 5, 'INS3181', 'Embedded Systems and Microcontrollers', 3, 'Embedded Systems and Microcontrollers');
+(1, 1, 1, 'INS3141', 'Transmission of Information', 3, 'Fundamentals of information theory and signal transmission'),
+(2, 2, 2, 'INS3135', 'Simulation of Digital Circuits', 3, 'Design and simulation of digital logic circuits'),
+(3, 3, 3, 'INS3155', 'Computer Vision', 3, 'Image processing and visual pattern recognition'),
+(4, 4, 4, 'INS3109', 'Networks and Telecommunications', 3, 'Computer networking protocols and telecommunications architecture'),
+(5, 5, 5, 'INS3181', 'Embedded Systems and Microcontrollers', 3, 'Microcontroller programming and embedded system design');
 
 -- Seed 5: semesters (5 records)
 INSERT INTO semesters (id, semester_name, start_date, end_date) VALUES
