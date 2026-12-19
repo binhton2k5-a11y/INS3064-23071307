@@ -33,7 +33,3 @@ Practice basic PHP output (`echo`, `print`), variables, HTML embedding, and cond
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W01 | Exercise | Introduction to PHP | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

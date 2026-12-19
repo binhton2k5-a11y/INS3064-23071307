@@ -31,7 +31,3 @@ Optional practice review exercises for Weeks 1–7 (PHP fundamentals, forms, MyS
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W08 | Exercise | Review & Midterm Exam | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

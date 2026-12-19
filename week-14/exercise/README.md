@@ -32,7 +32,3 @@ Audit vulnerabilities and apply defenses against XSS, SQL Injection, CSRF, and i
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W14 | Exercise | Security Methods | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

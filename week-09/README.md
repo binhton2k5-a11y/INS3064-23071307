@@ -1,7 +1,7 @@
 # Week 09 — Error Handling and Debugging
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 09 (Robust Calculator):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/EU0j98Q9JU0)
 
 ## Key Things Learned

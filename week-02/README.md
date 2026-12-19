@@ -1,7 +1,7 @@
 # Week 02 — Programming with PHP
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 02 (Grade Calculator):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/OyInf8tetuA)
 
 ## Key Things Learned

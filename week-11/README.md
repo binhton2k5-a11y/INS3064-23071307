@@ -1,7 +1,7 @@
 # Week 11 — Programming Techniques
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 11 (Contact Manager (OOP MVC)):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/m9NuF1UAWnw)
 
 ## Key Things Learned

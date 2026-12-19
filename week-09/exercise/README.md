@@ -31,7 +31,3 @@ Practice PHP error reporting, custom exceptions, `try/catch/finally`, and error 
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W09 | Exercise | Error Handling and Debugging | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

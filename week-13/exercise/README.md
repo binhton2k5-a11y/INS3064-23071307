@@ -31,7 +31,3 @@ Practice PHP cookies, session authentication, password hashing, and route protec
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W13 | Exercise | Cookies and Sessions | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

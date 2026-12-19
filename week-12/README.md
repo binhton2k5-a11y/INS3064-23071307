@@ -1,7 +1,7 @@
 # Week 12 — Web Application Development
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 12 (Product Management System):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/qP6YVkmqDQM)
 
 ## Key Things Learned

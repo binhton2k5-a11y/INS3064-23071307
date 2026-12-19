@@ -1,7 +1,7 @@
 # Week 08 — Review & Midterm Exam
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 08 (Midterm Review Notes):** [homework/](homework/) — Video: *(Add YouTube video link)*
 
 ## Key Things Learned

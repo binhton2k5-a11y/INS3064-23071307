@@ -1,7 +1,7 @@
 # Week 04 — Introduction to MySQL
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 04 (University Database):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/HOpeb_rPcLw)
 
 ## Key Things Learned

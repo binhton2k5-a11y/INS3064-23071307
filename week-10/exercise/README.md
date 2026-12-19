@@ -31,7 +31,3 @@ Practice connecting PHP to MySQL with PDO, executing prepared statements, and pe
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W10 | Exercise | PHP with MySQL | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

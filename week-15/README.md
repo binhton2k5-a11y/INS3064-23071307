@@ -1,7 +1,7 @@
 # Week 15 — jQuery and AJAX
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 15 (AJAX-Powered Product Management System):** [homework/](homework/) — Video: *(Add YouTube video link)*
 
 ## Key Things Learned

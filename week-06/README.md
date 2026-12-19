@@ -1,7 +1,7 @@
 # Week 06 — Database Design
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 06 (Online Bookstore ERD & Schema):** [homework/](homework/) — Video: [Watch Demo](https://youtu.be/K0IHHPIK9gc)
 
 ## Key Things Learned

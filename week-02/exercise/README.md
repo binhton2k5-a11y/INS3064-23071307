@@ -33,7 +33,3 @@ Practice PHP functions, loops, conditionals, and calculations across three in-cl
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W02 | Exercise | Programming with PHP | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

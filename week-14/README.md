@@ -1,7 +1,7 @@
 # Week 14 — Security Methods
 
 - **Student:** Hoang Hoa Binh (23071307)
-- **In-class Exercise:** [exercise/](exercise/) — Video: *(Add YouTube video link)*
+- **In-class Exercise:** [exercise/](exercise/)
 - **Homework 14 (Hardened Product Management System):** [homework/](homework/) — Video: *(Add YouTube video link)*
 
 ## Key Things Learned

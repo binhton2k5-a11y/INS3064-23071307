@@ -31,7 +31,3 @@ Build interactive jQuery UI widgets and AJAX JSON endpoints with debounced live 
 
 - *(Document any issues and fixes here)*
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W15 | Exercise | jQuery and AJAX | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

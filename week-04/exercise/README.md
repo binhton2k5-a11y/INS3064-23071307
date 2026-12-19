@@ -32,7 +32,3 @@ Create databases, tables, primary/foreign keys, and sample records in MySQL/phpM
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W04 | Exercise | Introduction to MySQL | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*

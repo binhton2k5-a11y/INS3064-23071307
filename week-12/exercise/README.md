@@ -31,7 +31,3 @@ Practice multi-entity CRUD, pagination, filtering, and secure file uploads.
 
 - Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
-## Demo video
-
-- **Expected YouTube Title:** `INS3064 | W12 | Exercise | Web Application Development | 23071307`
-- **Video Link:** *(Add Unlisted/Public YouTube video URL here)*
