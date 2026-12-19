@@ -8,16 +8,18 @@ Optional practice review exercises for Weeks 1–7 (PHP fundamentals, forms, MyS
 
 | File | Purpose |
 |---|---|
-| *(Optional)* | Midterm practice files |
+| `session08_exercise.php` | Self-submitting PHP registration form reviewing Name, Email, Age (18–100), and Gender validation with sticky fields (Exercise A) |
+| `sql_review.sql` | 3 midterm SQL review queries on `shop_db` (active customers, delivered/shipped monthly revenue, top 5 products by units sold) (Exercise B) |
+| `course_management_db.sql` | 5-table online course management schema (`users`, `courses`, `enrollments`, `lessons`, `reviews`) with sample data and 3 verification queries (Exercise C — bonus) |
 
 ## How to run
 
-1. Start Apache (and MySQL if needed) in XAMPP.
-2. Open `http://localhost/INS3064-23071307/week-08/exercise/`
+1. Open `http://localhost/INS3064-23071307/week-08/exercise/session08_exercise.php`.
+2. Run `sql_review.sql` (after Week 07 `setup_shop_db.sql`) and `course_management_db.sql` in phpMyAdmin.
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- Complete midterm practice set spanning PHP form validation, SQL reporting, and database design
 
 ## What I learned
 
@@ -27,7 +29,7 @@ Optional practice review exercises for Weeks 1–7 (PHP fundamentals, forms, MyS
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 

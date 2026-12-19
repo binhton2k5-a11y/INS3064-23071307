@@ -8,16 +8,18 @@ Practice core SQL `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `LIKE`, aggregates, an
 
 | File | Purpose |
 |---|---|
-| *(Pending)* | SQL query practice scripts from Session 5 in-class exercises |
+| `crud_queries.sql` | Populates `shop_db` with 10 products and demonstrates `INSERT`, `SELECT`/`WHERE`/`BETWEEN`/`LIKE`/`IN`, `UPDATE`, and `DELETE` (Exercise A) |
+| `advanced_queries.sql` | Demonstrates `ORDER BY DESC`, `LIMIT`/`OFFSET` pagination, `LIKE`, `COUNT`, `AVG`/`MIN`/`MAX`, `SUM(price * stock_qty)`, `GROUP BY`, and `HAVING` (Exercise B) |
+| `reporting_queries.sql` | Six business analytics reports using `CASE`, session-variable category ranking, price tiers, executive dashboard summary, and top-3 inventory value (Exercise C — bonus) |
 
 ## How to run
 
-1. Start Apache (and MySQL if needed) in XAMPP.
-2. Open `http://localhost/INS3064-23071307/week-05/exercise/`
+1. Start MySQL in XAMPP and open phpMyAdmin.
+2. Run `crud_queries.sql` first, then `advanced_queries.sql` and `reporting_queries.sql`.
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- End-to-end SQL CRUD, pagination, aggregation, and reporting query scripts against `shop_db`
 
 ## What I learned
 
@@ -27,7 +29,7 @@ Practice core SQL `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `LIKE`, aggregates, an
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 
