@@ -1,0 +1,26 @@
+body { font-family: Arial, sans-serif; background: #f2f6f4; color: #20312e; margin: 0; }
+nav { background: #145a50; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+nav a { color: #fff; text-decoration: none; font-weight: 700; margin-left: 16px; }
+main { max-width: 1020px; margin: 28px auto; background: #fff; border: 1px solid #d7e3df; border-radius: 10px; padding: 26px; }
+h1, h2 { color: #145a50; margin-top: 0; }
+.topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.btn { display: inline-block; padding: 9px 15px; border: 0; border-radius: 6px; background: #145a50; color: #fff; text-decoration: none; font-weight: 700; cursor: pointer; font-size: 0.9rem; }
+.btn.secondary { background: #e8f1ee; color: #145a50; }
+.btn.danger { background: #b42318; color: #fff; }
+.flash { padding: 12px 15px; border-radius: 8px; margin-bottom: 16px; }
+.flash.success { background: #e8f7ee; border: 1px solid #86c7a0; color: #125335; }
+.flash.error { background: #fdecec; border: 1px solid #e6a8a8; color: #9c1c1c; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #d8e2df; padding: 10px 12px; text-align: left; vertical-align: middle; }
+th { background: #145a50; color: #fff; }
+tbody tr:nth-child(even) { background: #f7faf9; }
+.thumb { width: 44px; height: 44px; object-fit: cover; border-radius: 6px; border: 1px solid #d5e0dd; vertical-align: middle; margin-right: 8px; }
+.placeholder { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; background: #eaf2ef; color: #5d6d68; border-radius: 6px; font-size: 0.72rem; margin-right: 8px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-weight: 700; margin-bottom: 5px; }
+.field input, .field select, .field textarea { width: 100%; box-sizing: border-box; padding: 9px 11px; border: 1px solid #bdcbc6; border-radius: 6px; font: inherit; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.stat-card { background: #f6fbf9; border: 1px solid #d6e4df; border-radius: 8px; padding: 16px; }
+.stat-card .label { color: #5d6d68; font-size: 0.85rem; }
+.stat-card .value { color: #145a50; font-size: 1.55rem; font-weight: 700; margin-top: 6px; }
+footer { text-align: center; color: #5d6d68; font-size: 0.85rem; padding: 20px 16px; }

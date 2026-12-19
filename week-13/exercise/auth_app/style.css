@@ -1,0 +1,21 @@
+body { font-family: Arial, sans-serif; background: #f2f6f4; color: #20312e; margin: 0; }
+nav { background: #145a50; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+nav a { color: #fff; text-decoration: none; font-weight: 700; margin-left: 14px; }
+main { max-width: 780px; margin: 28px auto; background: #fff; border: 1px solid #d7e3df; border-radius: 10px; padding: 26px; }
+h1, h2 { color: #145a50; margin-top: 0; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-weight: 700; margin-bottom: 5px; }
+.field input[type=text], .field input[type=email], .field input[type=password], .field select {
+    width: 100%; box-sizing: border-box; padding: 9px 11px; border: 1px solid #bdcbc6; border-radius: 6px; font: inherit;
+}
+.checkbox-row { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.btn { display: inline-block; padding: 9px 16px; border: 0; border-radius: 6px; background: #145a50; color: #fff; font-weight: 700; text-decoration: none; cursor: pointer; }
+.btn.secondary { background: #e8f1ee; color: #145a50; }
+.alert { padding: 12px 15px; border-radius: 8px; margin-bottom: 16px; }
+.alert.success { background: #e8f7ee; border: 1px solid #86c7a0; color: #125335; }
+.alert.error { background: #fdecec; border: 1px solid #e6a8a8; color: #9c1c1c; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #d8e2df; padding: 10px; text-align: left; }
+th { background: #145a50; color: #fff; }
+.badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; background: #e6f4f0; color: #145a50; }
+footer { text-align: center; color: #5d6d68; font-size: 0.85rem; padding: 20px 16px; }

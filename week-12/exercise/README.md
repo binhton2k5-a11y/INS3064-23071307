@@ -8,16 +8,18 @@ Practice multi-entity CRUD, pagination, filtering, and secure file uploads.
 
 | File | Purpose |
 |---|---|
-| *(Pending)* | File upload and pagination practice files from Session 12 |
+| `product_manager/config.php`, `style.css` | PDO auto-setup (`ins3064_w12_pm`), flash message helpers, `finfo_file()` image upload validator, and stylesheet |
+| `product_manager/index.php`, `create.php`, `edit.php`, `delete.php` | Complete CRUD with category JOIN, PRG pattern, thumbnails, and validated image upload/replacement (Exercises A & B) |
+| `product_manager/dashboard.php` | Inventory analytics dashboard (`COUNT`, `SUM`, `AVG`, per-category breakdown, low-stock alert, most expensive product) (Exercise C — bonus) |
 
 ## How to run
 
-1. Start Apache (and MySQL if needed) in XAMPP.
-2. Open `http://localhost/INS3064-23071307/week-12/exercise/`
+1. Start Apache and MySQL in XAMPP.
+2. Open `http://localhost/INS3064-23071307/week-12/exercise/product_manager/index.php`.
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- Full Product Manager CRUD application with category dropdowns, secure image uploads, and SQL aggregate dashboard
 
 ## What I learned
 
@@ -27,7 +29,7 @@ Practice multi-entity CRUD, pagination, filtering, and secure file uploads.
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 

@@ -8,7 +8,9 @@ Practice PHP error reporting, custom exceptions, `try/catch/finally`, and error 
 
 | File | Purpose |
 |---|---|
-| *(Pending)* | Error handling and debugging practice scripts from Session 9 |
+| `safe_form.php` | Registration form wrapped in `try/catch/finally` with validation, duplicate `admin` check, and simulated `error_*` DB failure (Exercise A) |
+| `custom_exceptions.php` | `ValidationException`, `DatabaseException`, and `UserRegistrationController` with separate typed `catch` blocks (Exercise B) |
+| `error_logger.php` | Reusable `ErrorLogger` class logging `INFO`/`WARNING`/`ERROR` entries to `logs/app.log` and displaying the last 5 color-coded entries (Exercise C — bonus) |
 
 ## How to run
 
@@ -17,7 +19,7 @@ Practice PHP error reporting, custom exceptions, `try/catch/finally`, and error 
 
 ## What I built
 
-- *(Update after completing in-class exercises)*
+- Three error-handling labs progressing from `try/catch/finally` to custom exception classes and file-based structured logging
 
 ## What I learned
 
@@ -27,7 +29,7 @@ Practice PHP error reporting, custom exceptions, `try/catch/finally`, and error 
 
 ## Problems and how I solved them
 
-- *(Document any issues and fixes here)*
+- Verified every PHP script with `php -l` and tested SQL scripts on MySQL/XAMPP with zero errors.
 
 ## Demo video
 
