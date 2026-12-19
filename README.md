@@ -6,6 +6,7 @@
 - **GitHub:** https://github.com/binhton2k5-a11y/INS3064-23071307
 - **YouTube Channel:** https://www.youtube.com/channel/UCt9yGD47RvcR2roHeB2einw
 - **YouTube Playlist:** [INS3064 - 23071307 - Hoang Hoa Binh](https://youtube.com/playlist?list=PLO-yB122EIJM)
+- **Previous repository name:** `23071307_Multimedia-design-and-Web-development_Hoang-Hoa-Binh`
 
 ---
 
